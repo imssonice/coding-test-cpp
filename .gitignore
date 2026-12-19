@@ -1,0 +1,13 @@
+# 컴파일된 실행파일
+build/
+baekjoon/*
+!baekjoon/*/
+!baekjoon/**/*.cpp
+
+# macOS 관련 파일
+.DS_Store
+*.dSYM/
+
+# 기타 임시 파일
+*.o
+*.out
